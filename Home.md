@@ -1,1 +1,2 @@
-[[Lexer]]
+* [[Lexer]]
+* [[Parser]]
