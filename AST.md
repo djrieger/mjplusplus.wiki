@@ -33,8 +33,7 @@
     ???BasicType :: Primitive_type std::string /* only one field is set (otherwise none or "", respectively) */
     ???Primitive_type = INT | BOOLEAN | VOID | NONE /* is an enum */
     ???ArrayType :: BasicType
-    Statement = Block | EmptyStatement??? | IfElseStatement | IfStatement | ExpressionStatement | WhileStatement | ReturnStatement | LVDStatement | InitLVDStatement
-    EmptyStatement???
+    Statement = Block | IfElseStatement | IfStatement | ExpressionStatement | WhileStatement | ReturnStatement | LVDStatement | InitLVDStatement
     IfStatement :: Expression Statement Statement?
     ExpressionStatement :: Expression
     WhileStatement :: Expression Statement
