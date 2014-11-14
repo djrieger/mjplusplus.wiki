@@ -20,28 +20,26 @@
 
 # AST as abstract algebra
     ???/* super class "Node" of all AST classes not shown (only needed for simplifying programming) */???
-    Program :: ClassDeclaration
+    Program :: ClassDeclaration*
     ClassDeclaration :: Ident Classmembers*
-    Ident :: String
-    Classmember = FieldDeclaration | MethodDeclaration | 
+    Ident :: std::string
+    Classmember = FieldDeclaration | MethodDeclaration | MainMethodDeclaration
     FieldDeclaration :: TypeIdent
-    MethodDeclaration :: TypeIdent TypeIdent* Statement
+    MethodDeclaration :: TypeIdent TypeIdent* Block
     MainMethodDeclaration = MethodDeclaration
-    TypeIdent :: Type Ident
-    Type = BasicType | ArrayType
-    BasicType :: Primitive_type std::string /* only one field is set (otherwise none or "", respectively) */
-    Primitive_type = INT | BOOLEAN | VOID | NONE /* is an enum */
-    ArrayType :: BasicType
-    Statement = Block??? | EmptyStatement??? | IfElseStatement | IfStatement | ExpressionStatement | WhileStatement | ReturnStatement | LVDStatement | InitLVDStatement
-    Block???
+    TypeIdent :: Type Ident???
+    Block :: Statement*
+    ???Type = BasicType | ArrayType
+    ???BasicType :: Primitive_type std::string /* only one field is set (otherwise none or "", respectively) */
+    ???Primitive_type = INT | BOOLEAN | VOID | NONE /* is an enum */
+    ???ArrayType :: BasicType
+    Statement = Block | EmptyStatement??? | IfElseStatement | IfStatement | ExpressionStatement | WhileStatement | ReturnStatement | LVDStatement | InitLVDStatement
     EmptyStatement???
-    IfElseStatement :: IfStatement Statement /* IfStatement is stored imlicitly through inheritance */
-    IfStatement :: Expression Statement
+    IfStatement :: Expression Statement Statement?
     ExpressionStatement :: Expression
     WhileStatement :: Expression Statement
-    ReturnStatement :: Expression ???
-    LVDStatement :: TypeIdent
-    InitLVDStatement :: LVDStatement Expression /* LVDStatement is stored imlicitly through inheritance */
+    ReturnStatement :: Expression?
+    LVDStatement :: TypeIdent Expression?
     Expression = BinaryExpression | PostfixExpression | PrimaryExpression | UnaryExpression
     BinaryExpression :: Expression Expression Token_type
     PostfixExpression :: PrimaryExpression PostfixOp*
