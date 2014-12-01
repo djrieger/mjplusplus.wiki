@@ -8,9 +8,12 @@
 * Node creation
  * classes, blocks, methods, fields...
  * this and pseudo stuff
- * method invocations
+ * method invocations & member access
+ * arrays
 
 * control flow
  * evaluate boolean values
  * if/while
  * short circuit
+
+* name mangling
