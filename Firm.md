@@ -17,4 +17,4 @@
  * short circuit
 
 * name mangling
- * documentation of libfirm on [id_mangle3](http://pp.ipd.kit.edu/firm/api_latest/a00101.html#gaba7e939ffeebc6f0c33b112e4e9a2dad). To avoid name clashes, we could use the class name as prefix.
+ * documentation of libfirm on [id_mangle3](http://pp.ipd.kit.edu/firm/api_latest/a00101.html#gaba7e939ffeebc6f0c33b112e4e9a2dad). To avoid name clashes when using the code generation of the backend, we could use the class name as prefix. 
