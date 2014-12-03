@@ -1,7 +1,7 @@
 * Simple code generation
- * Backend-transformation & Lowering
- * enable println
- * transform main-method and start it
+ * (DONE?) Backend-transformation & Lowering
+ * (DONE, UNTESTED) enable println
+ * (DONE, UNTESTED) transform main-method and start it
 
 * set-/get field values
 
@@ -16,5 +16,4 @@
  * if/while
  * short circuit
 
-* name mangling
- * documentation of libfirm on [id_mangle3](http://pp.ipd.kit.edu/firm/api_latest/a00101.html#gaba7e939ffeebc6f0c33b112e4e9a2dad). To avoid name clashes when using the code generation of the backend, we could use the class name as prefix. 
+* (DONE, UNTESTED) name mangling
