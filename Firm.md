@@ -10,6 +10,7 @@
  * this and pseudo stuff
  * method invocations & member access
  * arrays
+ * (DONE, UNTESTED) some operators
 
 * control flow
  * evaluate boolean values
