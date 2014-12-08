@@ -9,3 +9,4 @@
   The nodes op will be changed to op_Deleted and you must not do anything with
   the node anymore except testing its op.
  
+* Decide whether to use ```get_irn_link/set_irn_link``` or custom map implementation
