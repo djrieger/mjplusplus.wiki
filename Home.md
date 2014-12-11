@@ -1,5 +1,7 @@
+* [[Git]]
+* [[Documentation]]
 * [[Lexer]]
 * [[Parser]]
-* [[Git]]
 * [[AST]]
 * [[FIRM]]
+* [[Optimizations]]
