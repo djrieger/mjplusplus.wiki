@@ -14,7 +14,7 @@
 # Things to optimize
 
 ## on FIRM graph
-
+* care for: https://docs.google.com/spreadsheets/d/1mJmqPHsHgl0Up5pk6viozo1RmfIqJtXCJR6krrYpP2g/edit?usp=sharing
 * Div: 0/x -> 0 (or undef if x == 0), x/x -> 1 (or undef if x == 0), x/1 -> x, x/-1 -> -x, x/0 -> undef
 * Mod: 0%x -> 0 (or undef if x == 0), x%x -> 0 (or undef if x == 0), x%1 -> 0, x%-1 -> 0, x%0 -> undef
  * NOTE: No need to special case division by zero: From spec: "Das Verhalten in Situationen wie [...] Division durch 0 ist nicht spezifiziert."
